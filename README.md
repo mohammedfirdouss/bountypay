@@ -13,6 +13,7 @@ Open-source bounties, paid through PayPal once Claude checks the merged PR.
 [![PayPal sandbox](https://img.shields.io/badge/PayPal-sandbox_Payouts-003087)](https://developer.paypal.com/docs/payouts/)
 [![AG Grid](https://img.shields.io/badge/dashboard-AG_Grid-1e6ae0)](https://www.ag-grid.com/)
 
+
 ![The BountyPay dashboard with five demo bounties: two sent through PayPal, three held for review](docs/screenshots/dashboard.png)
 
 </div>
